@@ -1,0 +1,133 @@
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.filterBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filterBtn {
+  padding: 6px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 13px;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filterBtn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.filterBtnActive {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.viewer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 1px;
+  background: #e2e8f0;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.paneHeader {
+  background: #f8fafc;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.paneLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.paneHint {
+  font-size: 11px;
+  color: #94a3b8;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.paneBody {
+  background: #fff;
+  max-height: 65vh;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.block {
+  margin: 4px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.blockHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+}
+
+.blockText {
+  padding: 8px 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.typeTag {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.tagEqual { background: #dcfce7; color: #16a34a; }
+.tagDeleted { background: #fecaca; color: #dc2626; }
+.tagAdded { background: #bbf7d0; color: #16a34a; }
+.tagModified { background: #fef08a; color: #ca8a04; }
+
+.clauseNo {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.blockEqual { border-left: 3px solid #e2e8f0; }
+.blockDeleted { border-left: 3px solid #ef4444; background: #fef2f2; }
+.blockAdded { border-left: 3px solid #22c55e; background: #f0fdf4; }
+.blockModified { border-left: 3px solid #f59e0b; background: #fffbeb; }
+
+.charAdded {
+  background: #bbf7d0;
+  padding: 1px 0;
+}
+
+.charRemoved {
+  background: #fecaca;
+  text-decoration: line-through;
+  padding: 1px 0;
+}

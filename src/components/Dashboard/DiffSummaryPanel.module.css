@@ -1,0 +1,101 @@
+.panel {
+  background: #fff;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.cards {
+  display: flex;
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 18px;
+  border-radius: 8px;
+  min-width: 72px;
+}
+
+.cardGreen {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.cardRed {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.cardYellow {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.cardBlue {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+}
+
+.cardNum {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.cardLabel {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.riskSummary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.riskLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.riskBars {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+  align-items: center;
+}
+
+.riskBar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.riskBarInner {
+  display: inline-block;
+  height: 8px;
+  width: 24px;
+  border-radius: 4px;
+}
+
+.riskBarText {
+  font-size: 12px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.riskNone {
+  font-size: 12px;
+  color: #94a3b8;
+}
